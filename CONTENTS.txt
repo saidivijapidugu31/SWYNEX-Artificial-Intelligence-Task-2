@@ -1,0 +1,28 @@
+COMPLETE BUNDLE — Retail Sales & Margin Analysis
+
+This archive contains the analysis deliverables and all supplied source files available in this chat.
+
+Main deliverables:
+- Retail_Sales_Margin_Analysis.xlsx
+- FINDINGS_REPORT.md
+- README.md
+- analyze_sales.py
+- requirements.txt
+- Monthly_Category_Export.csv
+- Monthly_Region_Category_Export.csv
+
+Supporting folders:
+- input/: working copies of raw data, dictionary and analysis template
+- original_uploads/: original uploaded source files, preserving their supplied filenames
+- source_documents/: task brief, learning guide, KPI definitions and submission checklist
+- evidence/: validation results, test log and analysis manifest
+
+Original uploads included:
+- task-brief.pdf
+- learning-guide.pdf
+- analysis-template.xlsx
+- data-dictionary.csv
+- data-dictionary (1).csv
+- kpi-definitions.pdf
+- submission-checklist.pdf
+- retail-sales-raw (1).csv

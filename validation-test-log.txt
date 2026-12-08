@@ -1,0 +1,18 @@
+RETAIL SALES & MARGIN ANALYSIS - VALIDATION LOG
+All tests are local, deterministic checks. Synthetic rows are test-only.
+
+VAL-01 | Normal case - supplied retail dataset | PASS
+Expected: 504 valid rows; 21 excluded; net sales 734120.00; gross profit 257901.32
+Observed: 504 valid rows; 21 excluded; net sales 734120.00; gross profit 257901.32
+Evidence: Workbook: Data_Quality, KPI_Summary, Monthly_Category, Monthly_Region_Category
+
+VAL-02 | Empty / missing-input case | PASS
+Expected: 0 valid rows; 0 net sales; 0 gross profit; margin and return rate N/A
+Observed: 0 valid rows; 0 net sales; 0 gross profit; margin and return rate N/A
+Evidence: Reproduced with an empty DataFrame using the same column schema; no division-by-zero
+
+VAL-03 | Documented constraint violation | PASS
+Expected: Row rejected because returned must be 0 or 1; no sales contribution
+Observed: Row rejected by returned.isin([0,1]) validation; no sales contribution
+Evidence: Constraint test log in this sheet; synthetic test row is not mixed into supplied dataset
+

@@ -1,0 +1,12 @@
+{
+  "project": "Retail Sales & Margin Analysis",
+  "raw_rows": 525,
+  "raw_columns": 8,
+  "valid_rows": 504,
+  "excluded_rows": 21,
+  "net_sales": 734120.0,
+  "gross_profit": 257901.32,
+  "gross_margin_pct": 35.13,
+  "return_rate_pct": 7.94,
+  "generated_on": "2026-12-07"
+}
