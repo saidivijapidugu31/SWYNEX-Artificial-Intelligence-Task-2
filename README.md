@@ -1,0 +1,1 @@
+# SWYNEX-Artificial-Intelligence-Task-2
